@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Out Foound Hunt | Korea Food Guide</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+
+body{
+font-family:Poppins;
+margin:0;
+background:#0b1d36;
+color:#e5e7eb;
+scroll-behavior:smooth;
+}
+
+/* NAVBAR */
+
+header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 60px;
+background:#081427;
+position:sticky;
+top:0;
+z-index:1000;
+}
+
+.logo{
+font-size:24px;
+font-weight:700;
+}
+
+nav a{
+margin-left:25px;
+text-decoration:none;
+color:#cbd5e1;
+transition:0.3s;
+}
+
+nav a:hover{
+color:white;
+}
+
+/* HERO */
+
+.hero{
+height:90vh;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+background:url("https://images.unsplash.com/photo-1555992336-cbf0d5e89c9f") center/cover;
+position:relative;
+}
+
+.hero::after{
+content:"";
+position:absolute;
+background:rgba(0,0,0,0.5);
+top:0;
+left:0;
+width:100%;
+height:100%;
+}
+
+.hero-text{
+position:relative;
+z-index:1;
+animation:fadeUp 1.5s ease;
+}
+
+.hero h1{
+font-size:55px;
+margin-bottom:10px;
+}
+
+.btn{
+background:#3b82f6;
+padding:12px 30px;
+border-radius:8px;
+text-decoration:none;
+color:white;
+display:inline-block;
+margin-top:20px;
+transition:0.3s;
+}
+
+.btn:hover{
+transform:scale(1.05);
+}
+
+/* SECTION */
+
+section{
+padding:80px 10%;
+}
+
+/* FOOD GRID */
+
+.food-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:30px;
+margin-top:40px;
+}
+
+.food-card{
+background:#111827;
+border-radius:14px;
+overflow:hidden;
+transition:0.4s;
+opacity:0;
+transform:translateY(40px);
+}
+
+.food-card:hover{
+transform:translateY(-10px);
+}
+
+.food-card img{
+width:100%;
+height:220px;
+object-fit:cover;
+}
+
+.food-card h3{
+padding:10px 20px 0;
+}
+
+.food-card p{
+padding:0 20px 20px;
+color:#9ca3af;
+}
+
+/* RESTAURANTS */
+
+.restaurant{
+margin-top:50px;
+background:#111827;
+padding:20px;
+border-radius:12px;
+}
+
+.restaurant iframe{
+width:100%;
+height:300px;
+border:0;
+margin-top:10px;
+border-radius:8px;
+}
+
+/* CONTACT */
+
+form{
+max-width:500px;
+margin:auto;
+display:flex;
+flex-direction:column;
+gap:15px;
+}
+
+input,textarea{
+padding:12px;
+border:none;
+border-radius:6px;
+}
+
+textarea{
+height:120px;
+}
+
+/* FOOTER */
+
+footer{
+text-align:center;
+padding:30px;
+background:#081427;
+margin-top:40px;
+}
+
+/* ANIMATIONS */
+
+@keyframes fadeUp{
+
+from{
+opacity:0;
+transform:translateY(40px);
+}
+
+to{
+opacity:1;
+transform:translateY(0);
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">Out Foound Hunt</div>
+
+<nav>
+
+<a href="#home">Home</a>
+<a href="#restaurants">Restaurants</a>
+<a href="#foods">Foods</a>
+<a href="#about">About</a>
+<a href="#contact">Contact</a>
+
+</nav>
+
+</header>
+
+<!-- HOME -->
+
+<section class="hero" id="home">
+
+<div class="hero-text">
+
+<h1>Discover Korea's Hidden Food Gems</h1>
+
+<p>Premium food hunting across Seoul</p>
+
+<a href="#restaurants" class="btn">Start Exploring</a>
+
+</div>
+
+</section>
+
+<!-- RESTAURANTS -->
+
+<section id="restaurants">
+
+<h2>Top Restaurants</h2>
+
+<div class="restaurant">
+
+<h3>Midnight Seoul BBQ</h3>
+
+<p>Premium Korean BBQ famous for marinated galbi.</p>
+
+<iframe src="https://map.naver.com"></iframe>
+
+</div>
+
+
+<div class="restaurant">
+
+<h3>Han River Kitchen</h3>
+
+<p>Authentic Korean homemade dishes with a river view.</p>
+
+<iframe src="https://map.naver.com"></iframe>
+
+</div>
+
+
+<div class="restaurant">
+
+<h3>Gangnam Street Bites</h3>
+
+<p>Best late night Korean street food experience.</p>
+
+<iframe src="https://map.naver.com"></iframe>
+
+</div>
+
+</section>
+
+<!-- FOODS -->
+
+<section id="foods">
+
+<h2>Popular Korean Foods</h2>
+
+<div class="food-grid">
+
+<div class="food-card">
+
+<img src="https://images.unsplash.com/photo-1604908176997-125f25cc6f3d">
+
+<h3>Bibimbap</h3>
+
+<p>Mixed rice with vegetables, egg and spicy gochujang sauce.</p>
+
+</div>
+
+<div class="food-card">
+
+<img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c">
+
+<h3>Korean BBQ</h3>
+
+<p>Premium grilled beef and pork cooked at your table.</p>
+
+</div>
+
+<div class="food-card">
+
+<img src="https://images.unsplash.com/photo-1604908177453-7462950a6d1f">
+
+<h3>Tteokbokki</h3>
+
+<p>Chewy rice cakes in sweet spicy sauce.</p>
+
+</div>
+
+<div class="food-card">
+
+<img src="https://images.unsplash.com/photo-1585032226651-759b368d7246">
+
+<h3>Korean Ramen</h3>
+
+<p>Hot spicy noodles topped with egg and vegetables.</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ABOUT -->
+
+<section id="about">
+
+<h2>About Out Foound Hunt</h2>
+
+<p>
+
+Out Foound Hunt is a curated guide helping food lovers discover
+Korea's hidden restaurants, street food, and premium dining spots.
+Our mission is to help explorers find authentic Korean flavors
+across Seoul.
+
+</p>
+
+</section>
+
+<!-- CONTACT -->
+
+<section id="contact">
+
+<h2>Contact</h2>
+
+<form>
+
+<input type="text" placeholder="Your Name">
+
+<input type="email" placeholder="Email">
+
+<textarea placeholder="Message"></textarea>
+
+<button class="btn">Send</button>
+
+</form>
+
+</section>
+
+<footer>
+
+© 2026 Out Foound Hunt Korea
+
+</footer>
+
+<script>
+
+const cards=document.querySelectorAll(".food-card");
+
+window.addEventListener("scroll",()=>{
+
+cards.forEach(card=>{
+
+let top=card.getBoundingClientRect().top;
+
+if(top<window.innerHeight-100){
+
+card.style.opacity=1;
+card.style.transform="translateY(0)";
+
+}
+
+})
+
+})
+
+</script>
+
+</body>
+</html>
